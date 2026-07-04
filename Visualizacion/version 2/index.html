@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Planet STEAM — Aprende Data Science & Analytics</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --plum:#1A0533;--purple:#3D0A6B;--mid:#6B21A8;--bright:#9333EA;
+  --soft:#C084FC;--glow:#E9D5FF;--white:#FFFFFF;--off:#FAF7FF;
+  --line:#DDD6FE;--text:#1A0533;--muted:#6B5885;--gold:#F59E0B;--teal:#0CCEC8;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden}
+.container{max-width:1280px;margin:0 auto;padding:0 64px}
+.eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--bright);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:'';width:28px;height:2px;background:var(--bright);flex-shrink:0}
+.display{font-family:'EB Garamond',serif;font-size:clamp(40px,4.5vw,64px);font-weight:400;line-height:1.08;letter-spacing:-1px;color:var(--plum)}
+.display em{font-style:italic;color:var(--mid)}
+.btn-gold{background:var(--gold);color:var(--plum);padding:14px 28px;font-weight:700;border-radius:2px;display:inline-flex;align-items:center;gap:8px}
+.btn-primary{background:var(--purple);color:white;padding:14px 28px;font-weight:600;border-radius:2px}
+.r{opacity:0;transform:translateY(24px);transition:all .7s ease}
+.r.in{opacity:1;transform:translateY(0)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:400;background:var(--plum);height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 48px}
+.nav-logo{display:flex;align-items:center;gap:12px;color:white;text-decoration:none}
+.nav-logo-text{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700}
+.nav-links{display:flex;list-style:none;height:100%}
+.nav-links a{color:rgba(255,255,255,.7);padding:0 20px;display:flex;align-items:center;height:100%;text-decoration:none}
+.nav-cta{background:var(--bright);color:white;padding:9px 20px;border-radius:2px;font-weight:700}
+
+/* HERO + DEMOBAR + RUTAS + etc. (mismo estilo que index 19) */
+#hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding-top:68px}
+.hero-left{background:var(--plum);padding:80px;color:white;display:flex;flex-direction:column;justify-content:center}
+.hero-h1{font-family:'EB Garamond',serif;font-size:clamp(48px,5vw,78px);line-height:1}
+.qmd-hero{background:white;border-radius:8px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">
+    <span>Planet STEAM</span>
+    <span style="font-size:11px;opacity:0.7">EdTech LATAM</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#rutas">Data Analyst</a></li>
+    <li><a href="#rutas">Data Science</a></li>
+    <li><a href="#rutas">BI</a></li>
+    <li><a href="#rutas">AI Engineer</a></li>
+    <li><a href="#acceso">Precios</a></li>
+  </ul>
+  <a href="#" class="nav-cta" onclick="openModal(event)">Entrar con Google</a>
+</nav>
+
+<section id="hero">
+  <div class="hero-left">
+    <div class="eyebrow">Plataforma EdTech · Lima, Perú</div>
+    <h1 class="display">Aprende con<br><em>herramientas reales</em></h1>
+    <p style="font-size:17px;color:rgba(255,255,255,.75);max-width:460px">Data Science, Analytics, BI y STEAM Kids con demos Quarto en vivo.</p>
+    <div style="margin-top:32px">
+      <a href="#demobar" class="btn-gold">Ver Demo Gratis →</a>
+    </div>
+  </div>
+  <div style="background:linear-gradient(135deg,#2D0A52,#7C3AED);position:relative;display:flex;align-items:center;justify-content:center">
+    <!-- Quarto Hero Preview como en index(19) -->
+    <div class="qmd-hero" style="width:440px">
+      <div style="background:#F3F0FF;padding:10px;display:flex;gap:6px">
+        <div style="width:10px;height:10px;background:#FF5F57;border-radius:50%"></div>
+        <div style="width:10px;height:10px;background:#FFBD2E;border-radius:50%"></div>
+        <div style="width:10px;height:10px;background:#28C840;border-radius:50%"></div>
+      </div>
+      <div style="padding:24px;background:white">
+        <div style="background:#1A0533;color:#C084FC;padding:12px;font-family:monospace;font-size:12px;border-radius:6px">
+          ```{python}<br>
+          from sklearn.ensemble import RandomForestClassifier<br>
+          model.fit(...) → 94.2%
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="demobar" style="background:#FAF7FF;padding:60px 0">
+  <div class="container">
+    <h2 style="text-align:center;font-family:'EB Garamond',serif;font-size:42px;margin-bottom:40px">DemoBar Pública</h2>
+    <!-- Aquí iría el frame completo de Quarto como en index(19) -->
+    <div style="background:white;border:1px solid #DDD6FE;border-radius:12px;padding:20px;text-align:center">
+      <strong>Quarto Engine en vivo • Python + R + SQL</strong><br>
+      <small>Prueba real sin cuenta</small>
+    </div>
+  </div>
+</section>
+
+<!-- Rutas, Stats, Acceso, Gamificación, CTA, Footer (igual estructura que index 19) -->
+
+<footer style="background:#0F0121;color:white;padding:80px 0;text-align:center">
+  <p>Planet STEAM © 2026 • Luis Alberto Carreño • lcarrenoy@uni.pe</p>
+</footer>
+
+<script>
+// Funcionalidad básica (switch de tools, modal, etc.)
+function openModal(){ alert("Modal de registro - Planet STEAM"); }
+</script>
+</body>
+</html>

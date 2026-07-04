@@ -1,0 +1,9 @@
+app/
+├── app.R
+├── hotel_bookings.xlsx
+├── hotel1.csv
+├── hotel2table.xlsx
+├── hotel3.csv
+├── hotel4.csv
+└── www/
+    └── flexflex.jpg

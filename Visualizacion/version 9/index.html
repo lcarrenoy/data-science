@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Planet STEAM — EdTech & Career Intelligence</title>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Barlow:wght@300;400;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --plum: #1A0533; --purple: #3D0A6B; --mid: #6B21A8; --bright: #9333EA;
+            --soft: #C084FC; --glow: #E9D5FF; --gold: #F5A623; --muted: #6B5885;
+            --white: #FFFFFF; --off: #FAF7FF; --line: #DDD6FE; --text: #1A0533;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Barlow', sans-serif; background: var(--white); color: var(--text); overflow-x: hidden; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+        .display { font-family: 'EB Garamond', serif; font-size: clamp(40px, 5vw, 72px); line-height: 1; letter-spacing: -2px; }
+        .display em { font-style: italic; color: var(--bright); }
+
+        /* --- ANIMACIONES --- */
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* --- NAV --- */
+        nav { position: fixed; top: 0; width: 100%; height: 70px; background: var(--plum); display: flex; align-items: center; justify-content: space-between; padding: 0 50px; z-index: 1000; border-bottom: 1px solid rgba(192, 132, 252, 0.2); }
+        .nav-logo { color: white; font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 700; text-decoration: none; letter-spacing: 1px; }
+        .nav-logo span { color: var(--soft); }
+        .nav-cta { background: var(--bright); color: white; padding: 10px 22px; border-radius: 4px; text-decoration: none; font-weight: 700; font-size: 13px; transition: 0.3s; }
+        .nav-cta:hover { background: var(--mid); transform: translateY(-2px); }
+
+        /* --- HERO --- */
+        #hero { min-height: 100vh; display: grid; grid-template-columns: 1.2fr 0.8fr; padding-top: 70px; background: var(--plum); color: white; }
+        .hero-content { padding: 100px 60px; display: flex; flex-direction: column; justify-content: center; }
+        .hero-tag { font-family: 'Barlow Condensed', sans-serif; color: var(--soft); letter-spacing: 3px; font-weight: 700; margin-bottom: 20px; }
+        .hero-desc { font-size: 18px; color: rgba(255,255,255,0.7); margin: 30px 0; max-width: 500px; line-height: 1.6; }
+        .hero-visual { background: linear-gradient(135deg, var(--purple), var(--bright)); position: relative; display: flex; align-items: center; justify-content: center; }
+
+        /* --- DEMOBAR DINÁMICO --- */
+        #demobar { padding: 100px 0; background: var(--off); text-align: center; }
+        .demo-window { max-width: 900px; margin: 50px auto; background: #0F172A; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.2); text-align: left; }
+        .demo-nav { background: #1E293B; padding: 10px 20px; display: flex; gap: 15px; }
+        .demo-tab { color: #94A3B8; cursor: pointer; font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 4px; }
+        .demo-tab.active { background: var(--bright); color: white; }
+        .demo-code { padding: 30px; font-family: 'Courier New', monospace; color: #E2E8F0; line-height: 1.5; font-size: 14px; min-height: 200px; }
+
+        /* --- GAMIFICACIÓN HEATMAP --- */
+        #gamification { padding: 100px 0; }
+        .heatmap-container { display: grid; grid-template-columns: repeat(20, 15px); gap: 4px; justify-content: center; margin-top: 30px; }
+        .hm-cell { width: 15px; height: 15px; border-radius: 2px; background: #EEEBFF; }
+        .hm-cell.level-1 { background: #D6BCFA; }
+        .hm-cell.level-2 { background: #9F7AEA; }
+        .hm-cell.level-3 { background: #6B46C1; }
+
+        /* --- FOOTER --- */
+        footer { padding: 60px 0; background: var(--plum); color: rgba(255,255,255,0.5); text-align: center; font-size: 13px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#" class="nav-logo">PLANET <span>STEAM</span></a>
+    <div style="display:flex; gap:30px; align-items:center;">
+        <a href="#demobar" style="color:white; text-decoration:none; font-size:13px;">Demos</a>
+        <a href="#" class="nav-cta">Entrar con Google</a>
+    </div>
+</nav>
+
+<section id="hero">
+    <div class="hero-content">
+        <div class="hero-tag">SRS V2.5 · DATA SCIENCE & KIDS</div>
+        <h1 class="display">Aprende con<br><em>herramientas reales</em></h1>
+        <p class="hero-desc">La única plataforma que integra Quarto Engine con un sistema de gamificación profesional. 7 días gratis, luego $4 USD/mes.</p>
+        <div style="display:flex; gap:20px;">
+            <a href="#demobar" style="background:var(--gold); color:var(--plum); padding:15px 30px; text-decoration:none; font-weight:700; border-radius:4px;">Ver DemoBar</a>
+        </div>
+    </div>
+    <div class="hero-visual">
+        <div style="background:rgba(255,255,255,0.1); backdrop-filter:blur(10px); padding:40px; border-radius:20px; border:1px solid rgba(255,255,255,0.2);">
+            <div style="font-size:40px; font-weight:700;">$4.00</div>
+            <div style="font-size:12px; letter-spacing:2px; opacity:0.8;">PRUEBA DE 7 DÍAS</div>
+        </div>
+    </div>
+</section>
+
+<section id="demobar">
+    <div class="container reveal">
+        <div style="font-family:'Barlow Condensed'; color:var(--bright); font-weight:700; letter-spacing:2px;">DEMOBAR INTERACTIVO</div>
+        <h2 class="display" style="margin-top:10px;">Ejecuta código en <em>tiempo real</em></h2>
+        
+        <div class="demo-window">
+            <div class="demo-nav">
+                <div class="demo-tab active" onclick="updateCode('python')">Python</div>
+                <div class="demo-tab" onclick="updateCode('sql')">SQL</div>
+                <div class="demo-tab" onclick="updateCode('r')">R Language</div>
+            </div>
+            <div class="demo-code" id="code-box">
+                import pandas as pd<br>
+                import seaborn as sns<br><br>
+                df = pd.read_csv('progreso_steam.csv')<br>
+                print(df.describe())<br>
+                <span style="color:var(--soft)"># >> Output: Media de XP 940pts</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="gamification">
+    <div class="container reveal" style="text-align:center;">
+        <h2 class="display">Tu progreso estilo <em>GitHub</em></h2>
+        <p style="color:var(--muted); margin-top:20px;">Gana XP por cada lección y mantén tu racha activa.</p>
+        <div class="heatmap-container" id="heatmap"></div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Planet STEAM · Luis Alberto Carreño · lcarrenoy@uni.pe</p>
+    <p style="margin-top:10px;">SRS v2.5 Definitive Edition</p>
+</footer>
+
+<script>
+    // --- LÓGICA DE DEMOBAR ---
+    const codes = {
+        python: `import pandas as pd<br>import seaborn as sns<br><br>df = pd.read_csv('progreso_steam.csv')<br>print(df.describe())<br><span style="color:#C084FC"># >> Output: Media de XP 940pts</span>`,
+        sql: `SELECT <span style="color:#C084FC">nombre, xp</span> FROM alumnos<br>WHERE racha > 5<br>ORDER BY xp DESC;<br><br><span style="color:#C084FC">-- 124 registros encontrados</span>`,
+        r: `library(ggplot2)<br>ggplot(data = progress) +<br>  geom_bar(mapping = aes(x = modulo))<br><br><span style="color:#C084FC"># Gráfico generado exitosamente</span>`
+    };
+
+    function updateCode(lang) {
+        document.getElementById('code-box').innerHTML = codes[lang];
+        document.querySelectorAll('.demo-tab').forEach(tab => {
+            tab.classList.remove('active');
+            if(tab.innerText.toLowerCase().includes(lang)) tab.classList.add('active');
+        });
+    }
+
+    // --- GENERADOR DE HEATMAP ---
+    const heatmap = document.getElementById('heatmap');
+    for(let i=0; i<100; i++) {
+        const cell = document.createElement('div');
+        cell.className = 'hm-cell';
+        const level = Math.floor(Math.random() * 4);
+        if(level > 0) cell.classList.add('level-' + level);
+        heatmap.appendChild(cell);
+    }
+
+    // --- REVEAL ON SCROLL ---
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) entry.target.classList.add('active');
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>

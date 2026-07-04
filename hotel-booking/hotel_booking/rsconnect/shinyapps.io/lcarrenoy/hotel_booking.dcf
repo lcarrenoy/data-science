@@ -1,0 +1,12 @@
+name: hotel_booking
+title: hotel_booking
+username: lcarrenoy
+account: lcarrenoy
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15653429
+bundleId: 10989714
+url: https://lcarrenoy.shinyapps.io/hotel_booking/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

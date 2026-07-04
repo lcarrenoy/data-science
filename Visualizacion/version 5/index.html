@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planet STEAM — Demo Interactiva</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;700&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --plum: #1A0533;
+  --purple: #3D0A6B;
+  --mid: #6B21A8;
+  --bright: #9333EA;
+  --soft: #C084FC;
+  --gold: #F59E0B;
+  --muted: #6B5885;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Barlow',sans-serif; background:#fff; color:#1A0533; line-height:1.6; }
+nav { position:fixed; top:0; left:0; right:0; background:var(--plum); height:68px; display:flex; align-items:center; justify-content:space-between; padding:0 48px; z-index:1000; color:white; }
+.display { font-family:'EB Garamond',serif; font-size:clamp(42px,5vw,72px); line-height:1.05; }
+.btn-gold { background:var(--gold); color:var(--plum); padding:14px 32px; font-weight:700; border-radius:4px; text-decoration:none; display:inline-flex; align-items:center; gap:8px; }
+.btn-primary { background:var(--purple); color:white; padding:14px 32px; font-weight:600; border-radius:4px; }
+
+.status-pill { padding:6px 16px; border-radius:9999px; font-size:13px; font-weight:600; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="flex items-center gap-3">
+    <span class="text-3xl">🪐</span>
+    <div>
+      <div class="text-xl font-bold">Planet STEAM</div>
+      <div class="text-xs text-[#C084FC]">EdTech Platform</div>
+    </div>
+  </div>
+  <div class="flex gap-8 text-sm">
+    <a href="#rutas">Data Analyst</a>
+    <a href="#rutas">Data Science</a>
+    <a href="#rutas">BI</a>
+    <a href="#rutas">AI Engineer</a>
+  </div>
+  <div class="flex items-center gap-4">
+    <span class="px-4 py-2 bg-white/10 rounded text-sm">$4 / mes</span>
+    <button onclick="loginGoogle()" id="loginBtn"
+      class="bg-[#9333EA] hover:bg-[#7C3AED] px-6 py-2.5 rounded font-semibold transition">
+      Entrar con Google
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section style="min-height:100vh; padding-top:68px; display:grid; grid-template-columns:1fr 1fr; background:linear-gradient(to right, #1A0533, #3D0A6B); color:white;">
+  <div style="padding:100px 80px;">
+    <div class="uppercase tracking-widest text-sm mb-4 text-[#C084FC]">Plataforma EdTech · Lima, Perú</div>
+    <h1 class="display">Aprende con<br><em style="color:#C084FC">herramientas reales</em></h1>
+    <p style="font-size:18px; max-width:460px; margin:30px 0;">Data Science, Analytics, BI y STEAM Kids. Prueba todo sin crear cuenta.</p>
+    <div style="display:flex; gap:16px;">
+      <a href="#demobar" class="btn-gold">Ver demo gratis →</a>
+      <button onclick="loginGoogle()" class="btn-primary">Comenzar prueba — $4/mes</button>
+    </div>
+  </div>
+  <div style="display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#2D0A52,#7C3AED);">
+    <div style="background:white; color:black; padding:30px; border-radius:16px; box-shadow:0 20px 60px rgba(0,0,0,0.4); max-width:380px;">
+      <strong>Python + scikit-learn</strong><br><br>
+      <code style="font-size:14px; color:#10B981;">→ Accuracy: 94.2%</code>
+    </div>
+  </div>
+</section>
+
+<!-- DEMOBAR -->
+<section id="demobar" style="background:#FAF7FF; padding:80px 0; text-align:center;">
+  <h2 class="display" style="margin-bottom:16px;">DemoBar Pública</h2>
+  <p style="color:#6B5885; font-size:18px;">Visible para todos · <strong>sin cuenta requerida</strong></p>
+</section>
+
+<!-- ESTADOS DE USUARIO (TESTER) -->
+<section style="padding:80px 0; background:#f8f4ff;">
+  <div style="max-width:900px; margin:0 auto; text-align:center;">
+    <h2 class="display" style="margin-bottom:30px;">Estados de Usuario (Tester)</h2>
+    <div id="statusDisplay" style="font-size:18px; margin:20px 0; font-weight:600;"></div>
+    
+    <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center;">
+      <button onclick="setStatus(null)" class="status-pill" style="background:#94A3B820; color:#64748B; border:2px solid #94A3B8;">Anon</button>
+      <button onclick="setStatus('trialing')" class="status-pill" style="background:#F59E0B20; color:#92400E; border:2px solid #F59E0B;">Trialing</button>
+      <button onclick="setStatus('active')" class="status-pill" style="background:#10B98120; color:#065F46; border:2px solid #10B981;">Active</button>
+      <button onclick="setStatus('influencer')" class="status-pill" style="background:#A855F720; color:#4C1D95; border:2px solid #A855F7;">Influencer</button>
+      <button onclick="setStatus('canceled')" class="status-pill" style="background:#8B5CF620; color:#4C1D95; border:2px solid #8B5CF6;">Canceled</button>
+    </div>
+  </div>
+</section>
+
+<script>
+// Estado global
+let currentUser = { loggedIn: false, status: null, name: '' };
+
+function loginGoogle() {
+  currentUser.loggedIn = true;
+  currentUser.name = "Luis Alberto Carreño";
+  currentUser.status = "trialing";
+  document.getElementById('loginBtn').innerHTML = `👤 ${currentUser.name.split(' ')[0]}`;
+  updateStatusDisplay();
+  alert("✅ Conectado con Google (simulado)");
+}
+
+function setStatus(status) {
+  currentUser.status = status;
+  updateStatusDisplay();
+}
+
+function updateStatusDisplay() {
+  const el = document.getElementById('statusDisplay');
+  if (!currentUser.loggedIn) {
+    el.innerHTML = `Estado actual: <span style="color:#64748B">Anon / Demo</span>`;
+  } else {
+    let color = '#10B981';
+    if (currentUser.status === 'trialing') color = '#F59E0B';
+    if (currentUser.status === 'influencer') color = '#A855F7';
+    if (currentUser.status === 'canceled') color = '#8B5CF6';
+    el.innerHTML = `Usuario: <strong>${currentUser.name}</strong> | Estado: <span style="color:${color}">${currentUser.status || 'trialing'}</span>`;
+  }
+}
+
+updateStatusDisplay();
+</script>
+
+</body>
+</html>

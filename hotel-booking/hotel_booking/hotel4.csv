@@ -1,0 +1,783 @@
+week,reservation_status.hotel,Frec
+1,Canceled City Hotel,94
+1,Canceled Resort Hotel,40
+1,Check-Out City Hotel City Hotel,85
+1,Check-Out Resort Hotel,136
+1,No-Show City Hotel,3
+1,No-Show Resort Hotel,1
+2,Canceled City Hotel,149
+2,Canceled Resort Hotel,48
+2,Check-Out City Hotel City Hotel,61
+2,Check-Out Resort Hotel,223
+2,No-Show City Hotel,4
+3,Canceled City Hotel,219
+3,Canceled Resort Hotel,82
+3,Check-Out City Hotel City Hotel,124
+3,Check-Out Resort Hotel,254
+3,No-Show City Hotel,9
+3,No-Show Resort Hotel,5
+4,Canceled City Hotel,317
+4,Canceled Resort Hotel,74
+4,Check-Out City Hotel City Hotel,132
+4,Check-Out Resort Hotel,243
+4,No-Show City Hotel,4
+5,Canceled City Hotel,158
+5,Canceled Resort Hotel,101
+5,Check-Out City Hotel City Hotel,73
+5,Check-Out Resort Hotel,246
+5,No-Show City Hotel,1
+6,Canceled City Hotel,308
+6,Canceled Resort Hotel,67
+6,Check-Out City Hotel City Hotel,256
+6,Check-Out Resort Hotel,220
+6,No-Show Resort Hotel,1
+7,Canceled City Hotel,424
+7,Canceled Resort Hotel,94
+7,Check-Out City Hotel City Hotel,395
+7,Check-Out Resort Hotel,249
+7,No-Show City Hotel,4
+7,No-Show Resort Hotel,2
+8,Canceled City Hotel,182
+8,Canceled Resort Hotel,68
+8,Check-Out City Hotel City Hotel,271
+8,Check-Out Resort Hotel,239
+8,No-Show City Hotel,9
+8,No-Show Resort Hotel,1
+9,Canceled City Hotel,210
+9,Canceled Resort Hotel,88
+9,Check-Out City Hotel City Hotel,248
+9,Check-Out Resort Hotel,225
+9,No-Show City Hotel,2
+10,Canceled City Hotel,263
+10,Canceled Resort Hotel,144
+10,Check-Out City Hotel City Hotel,369
+10,Check-Out Resort Hotel,248
+10,No-Show City Hotel,3
+10,No-Show Resort Hotel,4
+11,Canceled City Hotel,323
+11,Canceled Resort Hotel,74
+11,Check-Out City Hotel City Hotel,485
+11,Check-Out Resort Hotel,240
+11,No-Show City Hotel,8
+11,No-Show Resort Hotel,2
+12,Canceled City Hotel,424
+12,Canceled Resort Hotel,185
+12,Check-Out City Hotel City Hotel,494
+12,Check-Out Resort Hotel,262
+12,No-Show City Hotel,5
+12,No-Show Resort Hotel,1
+13,Canceled City Hotel,405
+13,Canceled Resort Hotel,122
+13,Check-Out City Hotel City Hotel,548
+13,Check-Out Resort Hotel,219
+13,No-Show City Hotel,9
+13,No-Show Resort Hotel,1
+14,Canceled City Hotel,318
+14,Canceled Resort Hotel,90
+14,Check-Out City Hotel City Hotel,380
+14,Check-Out Resort Hotel,233
+14,No-Show City Hotel,6
+14,No-Show Resort Hotel,1
+15,Canceled City Hotel,388
+15,Canceled Resort Hotel,196
+15,Check-Out City Hotel City Hotel,553
+15,Check-Out Resort Hotel,259
+15,No-Show City Hotel,3
+15,No-Show Resort Hotel,2
+16,Canceled City Hotel,433
+16,Canceled Resort Hotel,16
+16,Check-Out City Hotel City Hotel,475
+16,Check-Out Resort Hotel,297
+16,No-Show City Hotel,1
+17,Canceled City Hotel,146
+17,Canceled Resort Hotel,89
+17,Check-Out City Hotel City Hotel,393
+17,Check-Out Resort Hotel,295
+17,No-Show City Hotel,4
+17,No-Show Resort Hotel,5
+18,Canceled City Hotel,198
+18,Canceled Resort Hotel,43
+18,Check-Out City Hotel City Hotel,416
+18,Check-Out Resort Hotel,207
+18,No-Show City Hotel,1
+18,No-Show Resort Hotel,1
+19,Canceled City Hotel,64
+19,Canceled Resort Hotel,39
+19,Check-Out City Hotel City Hotel,210
+19,Check-Out Resort Hotel,223
+19,No-Show City Hotel,3
+19,No-Show Resort Hotel,6
+20,Canceled City Hotel,80
+20,Canceled Resort Hotel,50
+20,Check-Out City Hotel City Hotel,145
+20,Check-Out Resort Hotel,141
+20,No-Show City Hotel,1
+20,No-Show Resort Hotel,4
+21,Canceled City Hotel,39
+21,Canceled Resort Hotel,61
+21,Check-Out City Hotel City Hotel,280
+21,Check-Out Resort Hotel,300
+21,No-Show City Hotel,2
+21,No-Show Resort Hotel,2
+22,Canceled City Hotel,86
+22,Canceled Resort Hotel,15
+22,Check-Out City Hotel City Hotel,277
+22,Check-Out Resort Hotel,216
+22,No-Show City Hotel,17
+22,No-Show Resort Hotel,3
+23,Canceled City Hotel,161
+23,Canceled Resort Hotel,125
+23,Check-Out City Hotel City Hotel,272
+23,Check-Out Resort Hotel,277
+23,No-Show City Hotel,8
+23,No-Show Resort Hotel,2
+24,Canceled City Hotel,258
+24,Canceled Resort Hotel,20
+24,Check-Out City Hotel City Hotel,171
+24,Check-Out Resort Hotel,149
+24,No-Show City Hotel,5
+24,No-Show Resort Hotel,4
+25,Canceled City Hotel,19
+25,Canceled Resort Hotel,37
+25,Check-Out City Hotel City Hotel,122
+25,Check-Out Resort Hotel,135
+25,No-Show City Hotel,2
+26,Canceled City Hotel,41
+26,Canceled Resort Hotel,60
+26,Check-Out City Hotel City Hotel,161
+26,Check-Out Resort Hotel,207
+26,No-Show City Hotel,2
+26,No-Show Resort Hotel,19
+27,Canceled City Hotel,175
+27,Canceled Resort Hotel,41
+27,Check-Out City Hotel City Hotel,282
+27,Check-Out Resort Hotel,233
+27,No-Show City Hotel,6
+27,No-Show Resort Hotel,2
+28,Canceled City Hotel,39
+28,Canceled Resort Hotel,34
+28,Check-Out City Hotel City Hotel,102
+28,Check-Out Resort Hotel,50
+28,No-Show City Hotel,1
+28,No-Show Resort Hotel,1
+29,Canceled City Hotel,33
+29,Canceled Resort Hotel,37
+29,Check-Out City Hotel City Hotel,164
+29,Check-Out Resort Hotel,158
+29,No-Show City Hotel,2
+29,No-Show Resort Hotel,3
+30,Canceled City Hotel,47
+30,Canceled Resort Hotel,11
+30,Check-Out City Hotel City Hotel,170
+30,Check-Out Resort Hotel,200
+30,No-Show City Hotel,18
+30,No-Show Resort Hotel,3
+31,Canceled City Hotel,139
+31,Canceled Resort Hotel,11
+31,Check-Out City Hotel City Hotel,232
+31,Check-Out Resort Hotel,179
+31,No-Show City Hotel,9
+31,No-Show Resort Hotel,3
+32,Canceled City Hotel,139
+32,Canceled Resort Hotel,15
+32,Check-Out City Hotel City Hotel,240
+32,Check-Out Resort Hotel,166
+32,No-Show City Hotel,9
+33,Canceled City Hotel,78
+33,Canceled Resort Hotel,57
+33,Check-Out City Hotel City Hotel,275
+33,Check-Out Resort Hotel,275
+33,No-Show City Hotel,11
+34,Canceled City Hotel,95
+34,Canceled Resort Hotel,173
+34,Check-Out City Hotel City Hotel,369
+34,Check-Out Resort Hotel,287
+34,No-Show City Hotel,22
+34,No-Show Resort Hotel,3
+35,Canceled City Hotel,325
+35,Canceled Resort Hotel,29
+35,Check-Out City Hotel City Hotel,379
+35,Check-Out Resort Hotel,226
+35,No-Show City Hotel,30
+35,No-Show Resort Hotel,4
+36,Canceled City Hotel,188
+36,Canceled Resort Hotel,129
+36,Check-Out City Hotel City Hotel,356
+36,Check-Out Resort Hotel,294
+36,No-Show City Hotel,25
+36,No-Show Resort Hotel,4
+37,Canceled City Hotel,236
+37,Canceled Resort Hotel,81
+37,Check-Out City Hotel City Hotel,413
+37,Check-Out Resort Hotel,232
+37,No-Show City Hotel,58
+37,No-Show Resort Hotel,7
+38,Canceled City Hotel,127
+38,Canceled Resort Hotel,46
+38,Check-Out City Hotel City Hotel,415
+38,Check-Out Resort Hotel,302
+38,No-Show City Hotel,7
+38,No-Show Resort Hotel,2
+39,Canceled City Hotel,223
+39,Canceled Resort Hotel,63
+39,Check-Out City Hotel City Hotel,423
+39,Check-Out Resort Hotel,329
+39,No-Show City Hotel,10
+39,No-Show Resort Hotel,2
+40,Canceled City Hotel,421
+40,Canceled Resort Hotel,116
+40,Check-Out City Hotel City Hotel,463
+40,Check-Out Resort Hotel,327
+40,No-Show City Hotel,12
+40,No-Show Resort Hotel,2
+41,Canceled City Hotel,209
+41,Canceled Resort Hotel,60
+41,Check-Out City Hotel City Hotel,408
+41,Check-Out Resort Hotel,304
+41,No-Show City Hotel,17
+41,No-Show Resort Hotel,5
+42,Canceled City Hotel,330
+42,Canceled Resort Hotel,79
+42,Check-Out City Hotel City Hotel,499
+42,Check-Out Resort Hotel,350
+42,No-Show City Hotel,11
+42,No-Show Resort Hotel,1
+43,Canceled City Hotel,344
+43,Canceled Resort Hotel,97
+43,Check-Out City Hotel City Hotel,452
+43,Check-Out Resort Hotel,269
+43,No-Show City Hotel,13
+43,No-Show Resort Hotel,1
+44,Canceled City Hotel,385
+44,Canceled Resort Hotel,115
+44,Check-Out City Hotel City Hotel,498
+44,Check-Out Resort Hotel,331
+44,No-Show City Hotel,9
+44,No-Show Resort Hotel,1
+45,Canceled City Hotel,383
+45,Canceled Resort Hotel,218
+45,Check-Out City Hotel City Hotel,469
+45,Check-Out Resort Hotel,353
+45,No-Show City Hotel,10
+45,No-Show Resort Hotel,4
+46,Canceled City Hotel,291
+46,Canceled Resort Hotel,78
+46,Check-Out City Hotel City Hotel,461
+46,Check-Out Resort Hotel,296
+46,No-Show City Hotel,2
+46,No-Show Resort Hotel,1
+47,Canceled City Hotel,322
+47,Canceled Resort Hotel,139
+47,Check-Out City Hotel City Hotel,481
+47,Check-Out Resort Hotel,309
+47,No-Show City Hotel,8
+47,No-Show Resort Hotel,4
+48,Canceled City Hotel,372
+48,Canceled Resort Hotel,137
+48,Check-Out City Hotel City Hotel,598
+48,Check-Out Resort Hotel,331
+48,No-Show City Hotel,10
+48,No-Show Resort Hotel,4
+49,Canceled City Hotel,248
+49,Canceled Resort Hotel,80
+49,Check-Out City Hotel City Hotel,461
+49,Check-Out Resort Hotel,248
+49,No-Show City Hotel,21
+49,No-Show Resort Hotel,2
+50,Canceled City Hotel,381
+50,Canceled Resort Hotel,94
+50,Check-Out City Hotel City Hotel,525
+50,Check-Out Resort Hotel,295
+50,No-Show City Hotel,17
+50,No-Show Resort Hotel,5
+51,Canceled City Hotel,375
+51,Canceled Resort Hotel,76
+51,Check-Out City Hotel City Hotel,530
+51,Check-Out Resort Hotel,209
+51,No-Show City Hotel,12
+51,No-Show Resort Hotel,1
+52,Canceled City Hotel,618
+52,Canceled Resort Hotel,109
+52,Check-Out City Hotel City Hotel,499
+52,Check-Out Resort Hotel,233
+52,No-Show City Hotel,8
+52,No-Show Resort Hotel,1
+53,Canceled City Hotel,228
+53,Canceled Resort Hotel,69
+53,Check-Out City Hotel City Hotel,505
+53,Check-Out Resort Hotel,245
+53,No-Show City Hotel,6
+53,No-Show Resort Hotel,6
+54,Canceled City Hotel,322
+54,Canceled Resort Hotel,78
+54,Check-Out City Hotel City Hotel,503
+54,Check-Out Resort Hotel,205
+54,No-Show City Hotel,16
+54,No-Show Resort Hotel,2
+55,Canceled City Hotel,273
+55,Canceled Resort Hotel,75
+55,Check-Out City Hotel City Hotel,454
+55,Check-Out Resort Hotel,202
+55,No-Show City Hotel,10
+56,Canceled City Hotel,205
+56,Canceled Resort Hotel,118
+56,Check-Out City Hotel City Hotel,464
+56,Check-Out Resort Hotel,208
+56,No-Show City Hotel,5
+56,No-Show Resort Hotel,1
+57,Canceled City Hotel,214
+57,Canceled Resort Hotel,119
+57,Check-Out City Hotel City Hotel,518
+57,Check-Out Resort Hotel,248
+57,No-Show City Hotel,6
+57,No-Show Resort Hotel,1
+58,Canceled City Hotel,209
+58,Canceled Resort Hotel,97
+58,Check-Out City Hotel City Hotel,487
+58,Check-Out Resort Hotel,234
+58,No-Show City Hotel,2
+58,No-Show Resort Hotel,1
+59,Canceled City Hotel,250
+59,Canceled Resort Hotel,123
+59,Check-Out City Hotel City Hotel,464
+59,Check-Out Resort Hotel,254
+59,No-Show City Hotel,7
+59,No-Show Resort Hotel,1
+60,Canceled City Hotel,305
+60,Canceled Resort Hotel,148
+60,Check-Out City Hotel City Hotel,470
+60,Check-Out Resort Hotel,257
+60,No-Show City Hotel,4
+60,No-Show Resort Hotel,1
+61,Canceled City Hotel,286
+61,Canceled Resort Hotel,144
+61,Check-Out City Hotel City Hotel,521
+61,Check-Out Resort Hotel,254
+61,No-Show City Hotel,9
+61,No-Show Resort Hotel,1
+62,Canceled City Hotel,265
+62,Canceled Resort Hotel,116
+62,Check-Out City Hotel City Hotel,450
+62,Check-Out Resort Hotel,243
+62,No-Show City Hotel,11
+62,No-Show Resort Hotel,2
+63,Canceled City Hotel,286
+63,Canceled Resort Hotel,105
+63,Check-Out City Hotel City Hotel,483
+63,Check-Out Resort Hotel,254
+63,No-Show City Hotel,7
+63,No-Show Resort Hotel,1
+64,Canceled City Hotel,345
+64,Canceled Resort Hotel,120
+64,Check-Out City Hotel City Hotel,432
+64,Check-Out Resort Hotel,196
+64,No-Show City Hotel,3
+64,No-Show Resort Hotel,1
+65,Canceled City Hotel,347
+65,Canceled Resort Hotel,66
+65,Check-Out City Hotel City Hotel,607
+65,Check-Out Resort Hotel,259
+65,No-Show City Hotel,10
+65,No-Show Resort Hotel,1
+66,Canceled City Hotel,314
+66,Canceled Resort Hotel,128
+66,Check-Out City Hotel City Hotel,550
+66,Check-Out Resort Hotel,277
+66,No-Show City Hotel,7
+66,No-Show Resort Hotel,1
+67,Canceled City Hotel,468
+67,Canceled Resort Hotel,112
+67,Check-Out City Hotel City Hotel,546
+67,Check-Out Resort Hotel,239
+67,No-Show City Hotel,4
+68,Canceled City Hotel,374
+68,Canceled Resort Hotel,114
+68,Check-Out City Hotel City Hotel,519
+68,Check-Out Resort Hotel,282
+68,No-Show City Hotel,5
+68,No-Show Resort Hotel,4
+69,Canceled City Hotel,527
+69,Canceled Resort Hotel,84
+69,Check-Out City Hotel City Hotel,583
+69,Check-Out Resort Hotel,326
+69,No-Show City Hotel,13
+69,No-Show Resort Hotel,1
+70,Canceled City Hotel,466
+70,Canceled Resort Hotel,179
+70,Check-Out City Hotel City Hotel,419
+70,Check-Out Resort Hotel,346
+70,No-Show City Hotel,7
+70,No-Show Resort Hotel,3
+71,Canceled City Hotel,355
+71,Canceled Resort Hotel,130
+71,Check-Out City Hotel City Hotel,563
+71,Check-Out Resort Hotel,341
+71,No-Show City Hotel,13
+71,No-Show Resort Hotel,4
+72,Canceled City Hotel,530
+72,Canceled Resort Hotel,108
+72,Check-Out City Hotel City Hotel,436
+72,Check-Out Resort Hotel,311
+72,No-Show City Hotel,8
+72,No-Show Resort Hotel,3
+73,Canceled City Hotel,377
+73,Canceled Resort Hotel,68
+73,Check-Out City Hotel City Hotel,450
+73,Check-Out Resort Hotel,249
+73,No-Show City Hotel,7
+73,No-Show Resort Hotel,2
+74,Canceled City Hotel,226
+74,Canceled Resort Hotel,38
+74,Check-Out City Hotel City Hotel,423
+74,Check-Out Resort Hotel,306
+74,No-Show City Hotel,7
+74,No-Show Resort Hotel,1
+75,Canceled City Hotel,186
+75,Canceled Resort Hotel,58
+75,Check-Out City Hotel City Hotel,436
+75,Check-Out Resort Hotel,200
+75,No-Show City Hotel,9
+75,No-Show Resort Hotel,1
+76,Canceled City Hotel,286
+76,Canceled Resort Hotel,73
+76,Check-Out City Hotel City Hotel,330
+76,Check-Out Resort Hotel,238
+76,No-Show City Hotel,9
+76,No-Show Resort Hotel,1
+77,Canceled City Hotel,247
+77,Canceled Resort Hotel,54
+77,Check-Out City Hotel City Hotel,369
+77,Check-Out Resort Hotel,219
+77,No-Show City Hotel,6
+77,No-Show Resort Hotel,3
+78,Canceled City Hotel,149
+78,Canceled Resort Hotel,33
+78,Check-Out City Hotel City Hotel,208
+78,Check-Out Resort Hotel,222
+78,No-Show City Hotel,3
+78,No-Show Resort Hotel,3
+79,Canceled City Hotel,142
+79,Canceled Resort Hotel,83
+79,Check-Out City Hotel City Hotel,251
+79,Check-Out Resort Hotel,222
+79,No-Show City Hotel,6
+79,No-Show Resort Hotel,1
+80,Canceled City Hotel,322
+80,Canceled Resort Hotel,93
+80,Check-Out City Hotel City Hotel,410
+80,Check-Out Resort Hotel,247
+80,No-Show City Hotel,3
+80,No-Show Resort Hotel,2
+81,Canceled City Hotel,223
+81,Canceled Resort Hotel,51
+81,Check-Out City Hotel City Hotel,338
+81,Check-Out Resort Hotel,204
+81,No-Show City Hotel,1
+81,No-Show Resort Hotel,3
+82,Canceled City Hotel,273
+82,Canceled Resort Hotel,41
+82,Check-Out City Hotel City Hotel,284
+82,Check-Out Resort Hotel,217
+82,No-Show City Hotel,5
+82,No-Show Resort Hotel,1
+83,Canceled City Hotel,211
+83,Canceled Resort Hotel,41
+83,Check-Out City Hotel City Hotel,318
+83,Check-Out Resort Hotel,296
+83,No-Show City Hotel,2
+83,No-Show Resort Hotel,2
+84,Canceled City Hotel,290
+84,Canceled Resort Hotel,48
+84,Check-Out City Hotel City Hotel,295
+84,Check-Out Resort Hotel,275
+84,No-Show City Hotel,3
+84,No-Show Resort Hotel,3
+85,Canceled City Hotel,199
+85,Canceled Resort Hotel,49
+85,Check-Out City Hotel City Hotel,287
+85,Check-Out Resort Hotel,269
+85,No-Show City Hotel,12
+85,No-Show Resort Hotel,2
+86,Canceled City Hotel,146
+86,Canceled Resort Hotel,84
+86,Check-Out City Hotel City Hotel,314
+86,Check-Out Resort Hotel,259
+86,No-Show City Hotel,2
+86,No-Show Resort Hotel,7
+87,Canceled City Hotel,291
+87,Canceled Resort Hotel,85
+87,Check-Out City Hotel City Hotel,424
+87,Check-Out Resort Hotel,345
+87,No-Show City Hotel,4
+87,No-Show Resort Hotel,11
+88,Canceled City Hotel,238
+88,Canceled Resort Hotel,122
+88,Check-Out City Hotel City Hotel,486
+88,Check-Out Resort Hotel,332
+88,No-Show City Hotel,39
+88,No-Show Resort Hotel,6
+89,Canceled City Hotel,292
+89,Canceled Resort Hotel,70
+89,Check-Out City Hotel City Hotel,452
+89,Check-Out Resort Hotel,291
+89,No-Show City Hotel,9
+89,No-Show Resort Hotel,7
+90,Canceled City Hotel,222
+90,Canceled Resort Hotel,120
+90,Check-Out City Hotel City Hotel,486
+90,Check-Out Resort Hotel,281
+90,No-Show City Hotel,7
+90,No-Show Resort Hotel,6
+91,Canceled City Hotel,343
+91,Canceled Resort Hotel,82
+91,Check-Out City Hotel City Hotel,489
+91,Check-Out Resort Hotel,246
+91,No-Show City Hotel,10
+91,No-Show Resort Hotel,1
+92,Canceled City Hotel,275
+92,Canceled Resort Hotel,49
+92,Check-Out City Hotel City Hotel,488
+92,Check-Out Resort Hotel,213
+92,No-Show City Hotel,8
+93,Canceled City Hotel,220
+93,Canceled Resort Hotel,101
+93,Check-Out City Hotel City Hotel,483
+93,Check-Out Resort Hotel,261
+93,No-Show City Hotel,6
+93,No-Show Resort Hotel,4
+94,Canceled City Hotel,429
+94,Canceled Resort Hotel,105
+94,Check-Out City Hotel City Hotel,459
+94,Check-Out Resort Hotel,261
+94,No-Show City Hotel,3
+94,No-Show Resort Hotel,4
+95,Canceled City Hotel,443
+95,Canceled Resort Hotel,178
+95,Check-Out City Hotel City Hotel,496
+95,Check-Out Resort Hotel,297
+95,No-Show City Hotel,4
+95,No-Show Resort Hotel,1
+96,Canceled City Hotel,414
+96,Canceled Resort Hotel,104
+96,Check-Out City Hotel City Hotel,424
+96,Check-Out Resort Hotel,284
+96,No-Show City Hotel,3
+97,Canceled City Hotel,565
+97,Canceled Resort Hotel,104
+97,Check-Out City Hotel City Hotel,505
+97,Check-Out Resort Hotel,287
+97,No-Show City Hotel,3
+97,No-Show Resort Hotel,2
+98,Canceled City Hotel,522
+98,Canceled Resort Hotel,163
+98,Check-Out City Hotel City Hotel,520
+98,Check-Out Resort Hotel,270
+98,No-Show City Hotel,10
+98,No-Show Resort Hotel,4
+99,Canceled City Hotel,379
+99,Canceled Resort Hotel,104
+99,Check-Out City Hotel City Hotel,501
+99,Check-Out Resort Hotel,281
+99,No-Show City Hotel,6
+99,No-Show Resort Hotel,2
+100,Canceled City Hotel,659
+100,Canceled Resort Hotel,78
+100,Check-Out City Hotel City Hotel,539
+100,Check-Out Resort Hotel,238
+100,No-Show City Hotel,7
+100,No-Show Resort Hotel,1
+101,Canceled City Hotel,400
+101,Canceled Resort Hotel,125
+101,Check-Out City Hotel City Hotel,561
+101,Check-Out Resort Hotel,304
+101,No-Show City Hotel,7
+101,No-Show Resort Hotel,5
+102,Canceled City Hotel,437
+102,Canceled Resort Hotel,196
+102,Check-Out City Hotel City Hotel,504
+102,Check-Out Resort Hotel,317
+102,No-Show City Hotel,26
+102,No-Show Resort Hotel,6
+103,Canceled City Hotel,454
+103,Canceled Resort Hotel,111
+103,Check-Out City Hotel City Hotel,490
+103,Check-Out Resort Hotel,241
+103,No-Show City Hotel,2
+103,No-Show Resort Hotel,6
+104,Canceled City Hotel,400
+104,Canceled Resort Hotel,150
+104,Check-Out City Hotel City Hotel,499
+104,Check-Out Resort Hotel,237
+104,No-Show City Hotel,7
+104,No-Show Resort Hotel,2
+105,Canceled City Hotel,368
+105,Canceled Resort Hotel,131
+105,Check-Out City Hotel City Hotel,460
+105,Check-Out Resort Hotel,230
+105,No-Show City Hotel,6
+106,Canceled City Hotel,386
+106,Canceled Resort Hotel,160
+106,Check-Out City Hotel City Hotel,540
+106,Check-Out Resort Hotel,240
+106,No-Show City Hotel,5
+106,No-Show Resort Hotel,1
+107,Canceled City Hotel,295
+107,Canceled Resort Hotel,131
+107,Check-Out City Hotel City Hotel,533
+107,Check-Out Resort Hotel,217
+107,No-Show City Hotel,3
+108,Canceled City Hotel,345
+108,Canceled Resort Hotel,136
+108,Check-Out City Hotel City Hotel,563
+108,Check-Out Resort Hotel,301
+108,No-Show City Hotel,6
+108,No-Show Resort Hotel,3
+109,Canceled City Hotel,218
+109,Canceled Resort Hotel,148
+109,Check-Out City Hotel City Hotel,478
+109,Check-Out Resort Hotel,219
+109,No-Show City Hotel,4
+109,No-Show Resort Hotel,2
+110,Canceled City Hotel,344
+110,Canceled Resort Hotel,153
+110,Check-Out City Hotel City Hotel,469
+110,Check-Out Resort Hotel,234
+110,No-Show City Hotel,7
+110,No-Show Resort Hotel,4
+111,Canceled City Hotel,249
+111,Canceled Resort Hotel,169
+111,Check-Out City Hotel City Hotel,457
+111,Check-Out Resort Hotel,249
+111,No-Show City Hotel,4
+111,No-Show Resort Hotel,4
+112,Canceled City Hotel,265
+112,Canceled Resort Hotel,140
+112,Check-Out City Hotel City Hotel,437
+112,Check-Out Resort Hotel,248
+112,No-Show City Hotel,4
+113,Canceled City Hotel,335
+113,Canceled Resort Hotel,180
+113,Check-Out City Hotel City Hotel,440
+113,Check-Out Resort Hotel,264
+113,No-Show City Hotel,6
+113,No-Show Resort Hotel,2
+114,Canceled City Hotel,199
+114,Canceled Resort Hotel,141
+114,Check-Out City Hotel City Hotel,471
+114,Check-Out Resort Hotel,240
+114,No-Show City Hotel,2
+114,No-Show Resort Hotel,2
+115,Canceled City Hotel,123
+115,Canceled Resort Hotel,95
+115,Check-Out City Hotel City Hotel,327
+115,Check-Out Resort Hotel,177
+115,No-Show City Hotel,6
+115,No-Show Resort Hotel,5
+116,Canceled City Hotel,360
+116,Canceled Resort Hotel,123
+116,Check-Out City Hotel City Hotel,518
+116,Check-Out Resort Hotel,269
+116,No-Show City Hotel,8
+116,No-Show Resort Hotel,3
+117,Canceled City Hotel,362
+117,Canceled Resort Hotel,123
+117,Check-Out City Hotel City Hotel,520
+117,Check-Out Resort Hotel,269
+117,No-Show City Hotel,8
+117,No-Show Resort Hotel,3
+118,Canceled City Hotel,363
+118,Canceled Resort Hotel,124
+118,Check-Out City Hotel City Hotel,522
+118,Check-Out Resort Hotel,270
+118,No-Show City Hotel,8
+118,No-Show Resort Hotel,3
+119,Canceled City Hotel,364
+119,Canceled Resort Hotel,124
+119,Check-Out City Hotel City Hotel,524
+119,Check-Out Resort Hotel,270
+119,No-Show City Hotel,8
+119,No-Show Resort Hotel,3
+120,Canceled City Hotel,366
+120,Canceled Resort Hotel,125
+120,Check-Out City Hotel City Hotel,526
+120,Check-Out Resort Hotel,270
+120,No-Show City Hotel,8
+120,No-Show Resort Hotel,3
+121,Canceled City Hotel,367
+121,Canceled Resort Hotel,125
+121,Check-Out City Hotel City Hotel,528
+121,Check-Out Resort Hotel,271
+121,No-Show City Hotel,8
+121,No-Show Resort Hotel,3
+122,Canceled City Hotel,369
+122,Canceled Resort Hotel,126
+122,Check-Out City Hotel City Hotel,530
+122,Check-Out Resort Hotel,271
+122,No-Show City Hotel,8
+122,No-Show Resort Hotel,3
+123,Canceled City Hotel,370
+123,Canceled Resort Hotel,126
+123,Check-Out City Hotel City Hotel,532
+123,Check-Out Resort Hotel,271
+123,No-Show City Hotel,8
+123,No-Show Resort Hotel,3
+124,Canceled City Hotel,371
+124,Canceled Resort Hotel,127
+124,Check-Out City Hotel City Hotel,534
+124,Check-Out Resort Hotel,272
+124,No-Show City Hotel,8
+124,No-Show Resort Hotel,3
+125,Canceled City Hotel,373
+125,Canceled Resort Hotel,127
+125,Check-Out City Hotel City Hotel,536
+125,Check-Out Resort Hotel,272
+125,No-Show City Hotel,8
+125,No-Show Resort Hotel,3
+126,Canceled City Hotel,374
+126,Canceled Resort Hotel,128
+126,Check-Out City Hotel City Hotel,538
+126,Check-Out Resort Hotel,272
+126,No-Show City Hotel,8
+126,No-Show Resort Hotel,3
+127,Canceled City Hotel,376
+127,Canceled Resort Hotel,128
+127,Check-Out City Hotel City Hotel,540
+127,Check-Out Resort Hotel,272
+127,No-Show City Hotel,8
+127,No-Show Resort Hotel,3
+128,Canceled City Hotel,377
+128,Canceled Resort Hotel,129
+128,Check-Out City Hotel City Hotel,542
+128,Check-Out Resort Hotel,273
+128,No-Show City Hotel,8
+128,No-Show Resort Hotel,3
+129,Canceled City Hotel,378
+129,Canceled Resort Hotel,129
+129,Check-Out City Hotel City Hotel,544
+129,Check-Out Resort Hotel,273
+129,No-Show City Hotel,8
+129,No-Show Resort Hotel,3
+130,Canceled City Hotel,380
+130,Canceled Resort Hotel,130
+130,Check-Out City Hotel City Hotel,546
+130,Check-Out Resort Hotel,273
+130,No-Show City Hotel,8
+130,No-Show Resort Hotel,3
+131,Canceled City Hotel,381
+131,Canceled Resort Hotel,130
+131,Check-Out City Hotel City Hotel,548
+131,Check-Out Resort Hotel,274
+131,No-Show City Hotel,8
+131,No-Show Resort Hotel,3
+132,Canceled City Hotel,382
+132,Canceled Resort Hotel,131
+132,Check-Out City Hotel City Hotel,550
+132,Check-Out Resort Hotel,274
+132,No-Show City Hotel,8
+132,No-Show Resort Hotel,3
+133,Canceled City Hotel,384
+133,Canceled Resort Hotel,131
+133,Check-Out City Hotel City Hotel,552
+133,Check-Out Resort Hotel,274
+133,No-Show City Hotel,8
+133,No-Show Resort Hotel,3

@@ -1,0 +1,34 @@
+---
+title: "Data table"
+subtitle: "Python, SQL y R"
+output:
+  html_document:
+    toc: TRUE
+    toc_float: TRUE
+    code_download: TRUE
+---
+
+## Tabla Interactiva de Ventas Online
+
+```{r}
+#| echo: false
+#| message: false
+
+# Cargar las librerías necesarias
+library(readxl)
+library(DT)
+
+# Leer los datos directamente desde el archivo de Excel
+# Asegúrate de que la ruta al archivo es correcta
+datos_de_excel <- read_excel("C:/Users/luisc_0ekf270/OneDrive/Documentos/DB/Online_Retail.xlsx")
+
+# Crear el datatable interactivo con los datos del Excel
+datatable(
+  datos_de_excel,
+  caption = "Tabla de Ventas Online desde Excel",
+  options = list(
+    pageLength = 10, # Mostrar 10 filas por página
+    scrollX = TRUE   # Añadir barra de desplazamiento horizontal si la tabla es muy ancha
+  )
+)
+```
